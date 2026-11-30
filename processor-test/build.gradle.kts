@@ -24,7 +24,7 @@ dependencies {
 
   // Data Faker
   implementation("io.github.dvgaba:easy-random-core:7.1.1")
-  implementation("net.datafaker:datafaker:2.4.2")
+  implementation("net.datafaker:datafaker:3.0.0")
 
   implementation(kotlin("reflect"))
   testImplementation(kotlin("test"))
